@@ -1,6 +1,6 @@
 👋 Hi, I’m Md Saad Kabir (@SaadKabir2410)
 
-💻 I’m a Front-End Developer passionate about building seamless cross-platform applications
+💻 I’m a Developer passionate about building seamless cross-platform applications
 
 🚀 Currently working with React, Next.js, and modern web technologies
 
